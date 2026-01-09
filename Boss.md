@@ -1,3 +1,5 @@
+# State Machine Flow
+
 ![My First Board](https://github.com/user-attachments/assets/e7839998-5010-4682-a048-4dfbc357e737)
 
 _[Boss State Machine Diagram (1/8/2026)](https://miro.com/app/board/uXjVGTXcrl8=/?share_link_id=428258922046), subject to change attack designs alter_
