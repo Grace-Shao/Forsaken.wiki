@@ -4,7 +4,8 @@ Since our characters are rigged, to make sure that sprite layers don't overlap w
 **order in layer (subject to change in future)**: 
 * HUE 5-15 
 * Eva 15-25 
-* ONE 25-35 
+* ONE 25-35
+* Attack Dog 15-25 (currently shares the same layer order as Eva, will change in future)
 
 ## Backgrounds
 Our backgrounds utilize parallax blurring, so it's very important we have set rendering layers. While all background assets are on the "Background" general layer, we utilize sorting layers within that:
